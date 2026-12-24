@@ -47,7 +47,7 @@ nav a{color:var(--mute);text-decoration:none;font-size:14px}nav a:hover{color:va
 </header>
 
 <nav><div>
-  <a href="#v1">Вариант 1</a><a href="#v2">Вариант 2</a><a href="#inside">Внутри книги</a><a href="#world">Мир</a><a href="#site">Сайт и промо</a>
+  <a href="#covers1">Обложка книги 1</a><a href="#v1">Вариант 1</a><a href="#v2">Вариант 2</a><a href="#inside">Внутри книги</a><a href="#world">Мир</a><a href="#site">Сайт и промо</a>
 </div></nav>
 
 <style>
@@ -56,6 +56,15 @@ nav a{color:var(--mute);text-decoration:none;font-size:14px}nav a:hover{color:va
 .pair .arr{font-family:"Cormorant Garamond",serif;font-size:48px;color:var(--gold);text-align:center}
 @media(max-width:800px){.pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pair .arr{display:none}}
 </style>
+<section id="covers1">
+  <div class="kick">Книга 1 · обложка</div>
+  <h2>Два направления обложки</h2>
+  <div class="grid c2">
+    <figure class="cover"><img loading="lazy" src="img_b1_illustr.jpg" alt="Книга 1: сакральная иллюстрация — Рэй между двумя жнецами с косами"><div class="cap">1. Сакральная иллюстрация — в идеале объёмная (слоями на плёнке, технология дальше)</div></figure>
+    <figure class="cover"><img loading="lazy" src="img_main.jpg" alt="Книга 1: золотое ар-нуво"><div class="cap">2. Золотое ар-нуво (фольга + ч/б печать + чёрный глиттер)</div></figure>
+  </div>
+</section>
+
 <section id="v1">
   <div class="kick">Вариант 1</div>
   <h2>Прозрачная суперобложка</h2>
@@ -97,9 +106,8 @@ nav a{color:var(--mute);text-decoration:none;font-size:14px}nav a:hover{color:va
 <section id="v2">
   <div class="kick">Золотое тиснение + глиттер</div>
   <h2>Вариант 2. Золотое тиснение</h2>
-  <div class="grid c3">
+  <div class="grid c2">
     <figure class="cover"><img loading="lazy" src="img_b1_gold.jpg" alt="Книга 1, золото"><div class="cap">Книга 1. Свадебный реквием (золото + глиттер)</div></figure>
-    <figure class="cover"><img loading="lazy" src="img_b2_v474.jpg" alt="Книга 2, вариант"><div class="cap">Книга 2. Сталь и пепел — в работе</div></figure>
     <figure class="cover"><img loading="lazy" src="img_b2_v477.jpg" alt="Книга 2, вариант"><div class="cap">Книга 2. Сталь и пепел — в работе</div></figure>
   </div>
 </section>
@@ -109,34 +117,29 @@ nav a{color:var(--mute);text-decoration:none;font-size:14px}nav a:hover{color:va
 <section id="tech2">
   <div class="kick">Вариант 2 · технология</div>
   <h2>Глиттер и золото</h2>
-  <div class="spec">
+  <div class="side">
+    <figure><img src="img_mock1.jpg" alt="Макет книги: чёрный глиттер и золотая фольга"></figure>
+    <div class="spec">
     <ul>
       <li>В основе чёрная глиттерная ламинация (для твёрдого переплёта чёрная глиттерная переплётная ткань).</li>
       <li>Золотое горячее тиснение отдельных элементов фольгой: арка, месяц-солнце-месяц, крылья, нити, название.</li>
       <li>Жнецы матовые, без блеска: шелкография кроющей матовой краской (чёрный и серый) или матовая фольга.</li>
     </ul>
-  </div>
-  <div class="grid c2">
-    <figure><img src="img_mock1.jpg" alt="Макет книги: чёрный глиттер и золотая фольга"></figure>
-    <figure><img src="img_mock2.jpg" alt="Макет книги в руке на фоне книжных полок"></figure>
+    </div>
   </div>
 </section>
+<style>.side{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}@media(max-width:800px){.side{grid-template-columns:1fr}}</style>
 
 <style>
 .inside figure{margin-bottom:40px}
 .inside img{border-radius:3px}
-.note{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,2.4vw,30px);line-height:1.25;color:var(--ink);max-width:880px;margin:0 0 48px;padding-left:18px;border-left:2px solid var(--red)}
+.note{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,2.4vw,30px);line-height:1.25;color:var(--ink);max-width:880px;margin:0 0 48px;padding-left:18px;border-left:2px solid var(--gold)}
 </style>
 <section id="inside" class="inside">
-  <div class="kick">Внутри книги</div><h2>Развороты</h2>
-  <div class="grid c2">
-    <figure><img src="img_spread_normal.jpg" alt="Разворот обычной главы"><div class="cap">Глава 1</div></figure>
-    <figure><img src="img_spread_red.jpg" alt="Разворот красной главы с красной рамкой"><div class="cap">Красная глава</div></figure>
-  </div>
-  <p class="note">Главы, в которых кто-то погибает, обведены красной рамкой: читатель быстро запоминает этот знак и, едва увидев красное, понимает — в этой главе кто-то умрёт.</p>
-  <div>
-  </div>
-  <figure><img src="img_darken.jpg" alt="Четыре страницы: рамка темнеет от светло-серой к чёрной, последняя страница чёрная с белой рамкой"><div class="cap">К Дню Единения (к концу книги серая рамка обычных глав становится всё темнее, последняя, 26-я глава открывается чёрной бумагой и белой рамкой)</div></figure>
+  <div class="kick">Внутри книги</div><h2>Три луны</h2>
+  <p class="note">В начале каждой главы — солнце и два месяца. С каждой главой месяцы растут от тонкой белой дуги до полной луны и сближаются, а к середине книги солнце становится луной — время идёт к Единению. Под ними горит свеча, а в главе, где погибает кто-то важный, она гаснет. В последней главе три полные луны сходятся в линию и светятся, а глава напечатана на чёрном.</p>
+  <figure><img loading="lazy" src="img_slides_tri_luny.jpg" alt="Четыре страницы: главы 1, 13, 18 и 26 — месяцы растут, свеча горит или гаснет, 26-я глава на чёрном"></figure>
+  <figure><img loading="lazy" src="img_slides_vinetki.jpg" alt="Виньетки на готовых знаках и концовки глав: череп и лилия"></figure>
 </section>
 
 <section id="world">
@@ -185,7 +188,7 @@ nav a{color:var(--mute);text-decoration:none;font-size:14px}nav a:hover{color:va
 
 <script>
 {
-const card=(src,cap,alt)=>`<figure class="cover"><img loading="lazy" src="img/${src}" alt="${alt||cap||''}">${cap?`<div class="cap">${cap}</div>`:''}</figure>`;
+const card=(src,cap,alt)=>`<figure class="cover"><img loading="lazy" src="img_${src}" alt="${alt||cap||''}">${cap?`<div class="cap">${cap}</div>`:''}</figure>`;
 const put=(id,items)=>{document.getElementById(id).innerHTML=items.map(a=>card(...a)).join('')};
 }
 </script>
